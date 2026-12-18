@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section-pad {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange focus-visible:ring-offset-2;
+  }
+  .btn-primary {
+    @apply btn bg-brand-orange text-white shadow-soft hover:-translate-y-0.5 hover:bg-brand-orange-dark;
+  }
+  .btn-outline {
+    @apply btn border border-white/60 text-white hover:bg-white hover:text-navy-deep;
+  }
+  .btn-outline-dark {
+    @apply btn border border-navy text-navy hover:bg-navy hover:text-white;
+  }
+  .input-field {
+    @apply w-full rounded-md border border-slate-300 bg-white px-4 py-3 text-sm text-ink placeholder:text-slate-400 transition focus:border-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange/30;
+  }
+}
