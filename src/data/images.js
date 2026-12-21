@@ -10,7 +10,7 @@ export const images = {
   heroAbout: u('photo-1578575437130-527eed3abbec', 2000), // containers
   heroNetwork: u('photo-1436491865332-7a61a109cc05', 2000), // cargo aircraft
   heroContact: u('photo-1586528116311-ad8dd3c8310d', 2000), // warehouse
-  intro: u('photo-1553413077-190dd305871c', 1200), // warehouse operations
+  intro: '/images/intro.jpg', // warehouse operations
   why: u('photo-1601584115197-04ecc0da31d7', 1200), // trucks
   hyderabad: u('photo-1572455044327-7348c1be7267', 1200),
   air: u('photo-1569154941061-e231b4725ef1', 1200),

@@ -16,7 +16,7 @@ export function Logo({ light = true }) {
   <span className={`font-display text-lg font-extrabold tracking-wide sm:text-xl ${
     light ? "text-white" : "text-navy-deep"
   }`}>
-    TREXVOLA <span className="text-brand-orange">CARGO</span>
+    TREXVOLA <span className="text-brand-orange">CARGO PRIVATE LIMITED</span>
   </span>
 </span>
   );

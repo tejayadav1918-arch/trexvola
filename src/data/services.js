@@ -122,8 +122,7 @@ export const services = [
     ],
     image: images.door,
     imageAlt: 'Delivery of packaged cargo from collection point to destination',
-  },
-  
+  }
 ];
 
 export const footerServices = services
