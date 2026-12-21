@@ -74,30 +74,7 @@ export const services = [
     image: images.road,
     imageAlt: 'Trucks on a highway for domestic cargo transportation',
   },
-  {
-    id: 'customs-clearance',
-    icon: FileCheck2,
-    title: 'Customs Clearance Assistance',
-    footerLabel: 'Customs Clearance Assistance',
-    short:
-      'Customs-related coordination and documentation support for cargo imports and exports.',
-    description:
-      'Support customers with customs-related coordination and documentation requirements associated with cargo imports and exports. We assist with organising the information needed and coordinate with relevant customs professionals where required.',
-    features: [
-      'Documentation coordination',
-      'Customs process assistance',
-      'Shipment information management',
-      'Coordination with relevant customs professionals',
-      'Import and export support',
-    ],
-    benefits: [
-      'Better-organised shipment information',
-      'Fewer avoidable documentation gaps',
-      'Guidance on what is typically required',
-    ],
-    image: images.customs,
-    imageAlt: 'Shipping containers at a port awaiting customs processing',
-  },
+  
   {
     id: 'warehousing',
     icon: Warehouse,
@@ -146,30 +123,7 @@ export const services = [
     image: images.door,
     imageAlt: 'Delivery of packaged cargo from collection point to destination',
   },
-  {
-    id: 'documentation',
-    icon: FileText,
-    title: 'Import & Export Documentation Support',
-    footerLabel: 'Documentation Support',
-    short:
-      'Support coordinating the documents and information required for import and export shipments.',
-    description:
-      'Assist businesses with coordinating the documents and information required for import and export shipments, so paperwork is prepared consistently and in time.',
-    features: [
-      'Commercial invoice coordination',
-      'Packing list assistance',
-      'Shipping documentation support',
-      'Import/export document coordination',
-      'Shipment information management',
-    ],
-    benefits: [
-      'Consistent, well-organised paperwork',
-      'Helps reduce back-and-forth delays',
-      'Clear checklist for each shipment',
-    ],
-    image: images.docs,
-    imageAlt: 'Shipping documents and invoices prepared for export',
-  },
+  
 ];
 
 export const footerServices = services
