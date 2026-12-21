@@ -1,3 +1,4 @@
+
 import { MapPin, Mail, Phone, ExternalLink } from 'lucide-react';
 import SEO from '../components/SEO';
 import Hero from '../components/Hero';
@@ -39,8 +40,8 @@ export default function Contact() {
     <>
       <SEO
         title="Contact TREXVOLA CARGO | Get a Freight Quote"
-        description="Contact TREXVOLA CARGO in Sultan Bazar, Hyderabad to discuss your freight forwarding and logistics needs. Call, email or WhatsApp our team."
-        keywords="contact Trexvola Cargo, freight quote Hyderabad, logistics enquiry, cargo enquiry"
+        description="Get in touch with TREXVOLA CARGO for information about freight forwarding, cargo transportation and logistics requirements. Contact us by phone or email."
+        keywords="contact Trexvola Cargo, freight quote, logistics enquiry, cargo enquiry, transportation services"
       />
 
       <Hero
@@ -48,7 +49,7 @@ export default function Contact() {
         imageAlt="Cargo warehouse where shipments are prepared for dispatch"
         eyebrow="Contact Us"
         title="Let's Talk About Your Cargo."
-        text="Have a shipment requirement? Contact our team to discuss your freight forwarding and logistics needs."
+        text="Looking for cargo transportation or freight forwarding assistance? Get in touch with our team to discuss your requirements and explore suitable logistics solutions."
       />
 
       {/* Contact cards */}
@@ -106,7 +107,11 @@ export default function Contact() {
       {/* FAQ */}
       <section className="section-pad bg-surface">
         <div className="container-x">
-          <SectionTitle eyebrow="FAQ" title="Frequently Asked Questions" subtitle="Quick answers to common freight forwarding questions." />
+          <SectionTitle
+            eyebrow="FAQ"
+            title="Frequently Asked Questions"
+            subtitle="Find answers to common questions about cargo transportation and logistics."
+          />
           <FAQ />
         </div>
       </section>
